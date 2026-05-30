@@ -1,0 +1,16 @@
+CustomerID,Name,Gender,Age,AnnualIncome,SpendingScore,Cluster
+1,Jairam,Male,22,650000,78,2
+2,Sneha,Female,21,450000,65,2
+3,Sai Kalyan,Male,22,800000,90,2
+4,Sudeep,Male,23,720000,82,2
+5,Lakshmi,Female,24,500000,55,2
+6,Priya,Female,26,900000,95,1
+7,Rahul,Male,29,350000,40,0
+8,Anjali,Female,27,1200000,98,1
+9,Kiran,Male,31,400000,35,0
+10,Divya,Female,28,750000,75,4
+11,Arjun,Male,32,1500000,99,3
+12,Pooja,Female,25,600000,72,2
+13,Ravi,Male,35,250000,25,0
+14,Keerthi,Female,30,850000,85,4
+15,Vikram,Male,33,950000,92,4
